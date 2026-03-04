@@ -141,18 +141,6 @@ await bookLaunch({ variables: { launchId: launch.id } })
 
 ---
 
-## ✅ Evaluation Criteria
-
-| Criteria | Weight |
-|----------|--------|
-| **Custom hook design** — clean API, proper abstraction | 25% |
-| **Conditional rendering** — all states handled correctly | 25% |
-| **State management** — tracking booking per item | 20% |
-| **Component composition** — proper prop passing, keys | 15% |
-| **Code quality** — readable, follows React conventions | 15% |
-
----
-
 ## 💡 Hints
 
 - Wrap fetched data: `data?.launches ?? []`
